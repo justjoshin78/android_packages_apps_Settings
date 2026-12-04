@@ -59,6 +59,12 @@
             android:summary="@string/owner_info_settings_summary" />
 
         <SwitchPreferenceCompat
+            android:key="lockscreen_qs_disabled_switch"
+            android:title="@string/lockscreen_qs_disabled_title"
+            android:summary="@string/lockscreen_qs_disabled_summary"
+            settings:controller="com.android.settings.display.LockscreenQsDisabledPreferenceController" />
+
+        <SwitchPreferenceCompat
             android:key="lockscreen_privacy_wallet_switch"
             android:title="@string/lockscreen_privacy_wallet_setting_toggle"
             android:summary="@string/lockscreen_privacy_wallet_summary"
